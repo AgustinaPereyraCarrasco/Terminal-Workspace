@@ -1,0 +1,20 @@
+body {
+  background-color: #1e1e2e;
+  font-family: monospace;
+}
+
+#inputText {
+  width: 45vw;
+  background-color: #1e1e2e;
+  color: gray;
+  font-family: monospace;
+  font-size: large;
+  border: none;
+  resize: none;
+  outline: none;
+
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  line-height: 1.3;
+}
